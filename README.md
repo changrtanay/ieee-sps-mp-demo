@@ -1,4 +1,6 @@
 [![Live Demo](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://ieee-sps-mp.vercel.app/) [![Official Deployment](https://img.shields.io/badge/Official-Deployment-green?style=for-the-badge)](https://spsmp.iiti.ac.in)
+##### Live Demo: https://ieee-sps-mp.vercel.app/
+##### Official Deployment: https://spsmp.iiti.ac.in
 # IEEE SPS MP Chapter Website 🌐
 
 Welcome to the official repository of the **IEEE Signal Processing Society (SPS) Madhya Pradesh Chapter** website, built with **React.js**, **Tailwind CSS**, and **Framer Motion**. This platform serves as a dynamic hub for chapter updates, events, membership information, and community engagement.
